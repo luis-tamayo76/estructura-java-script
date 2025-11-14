@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritmos en Práctica Docente</title>
+    <!-- Enlace al archivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 Estructuras Algorítmicas en Educación</h1>
+            <p>Aplicaciones Prácticas de Algoritmos en la Práctica Docente</p>
+            <p class="subtitle">Comprendiendo la lógica computacional aplicada al contexto educativo</p>
+        </header>
+
+        <nav>
+            <button class="nav-btn active" onclick="mostrarSeccion('introduccion')">📚 Introducción</button>
+            <button class="nav-btn" onclick="mostrarSeccion('secuenciales')">➡️ Secuenciales</button>
+            <button class="nav-btn" onclick="mostrarSeccion('condicionales')">🔀 Condicionales</button>
+            <button class="nav-btn" onclick="mostrarSeccion('ciclos')">🔄 Ciclos</button>
+            <button class="nav-btn" onclick="mostrarSeccion('arreglos')">📊 Arreglos</button>
+            <button class="nav-btn" onclick="mostrarSeccion('busqueda')">🔍 Búsqueda</button>
+            <button class="nav-btn" onclick="mostrarSeccion('ordenamiento')">📈 Ordenamiento</button>
+        </nav>
+
+        <div class="content">
+            <!-- ============================================ -->
+            <!-- SECCIÓN: INTRODUCCIÓN -->
+            <!-- ============================================ -->
+            <div id="introduccion" class="section active">
+                <div class="card">
+                    <h3>📚 ¿Por qué Estructuras Algorítmicas en Educación?</h3>
+                    <p>Las estructuras algorítmicas son patrones fundamentales de pensamiento lógico que nos permiten resolver problemas de manera sistemática. En el contexto educativo, estas estructuras son esenciales para:</p>
+                    
+                    <div class="teoria">
+                        <h5>🎯 Importancia en la Práctica Docente:</h5>
+                        <ul>
+                            <li><strong>Automatización de procesos:</strong> Cálculo de notas, estadísticas y reportes</li>
+                            <li><strong>Toma de decisiones:</strong> Clasificación de estudiantes según criterios</li>
+                            <li><strong>Gestión de información:</strong> Organización de datos académicos</li>
+                            <li><strong>Análisis de datos:</strong> Identificación de patrones y tendencias</li>
+                            <li><strong>Optimización del tiempo:</strong> Reducción de tareas repetitivas</li>
+                        </ul>
+                    </div>
+
+                    <h4>📖 Conceptos Fundamentales</h4>
+                    
+                    <div class="grid-2">
+                        <div class="teoria">
+                            <h5>¿Qué es un Algoritmo?</h5>
+                            <p>Un algoritmo es una secuencia finita de pasos bien definidos que resuelven un problema específico. En educación, los algoritmos nos ayudan a sistematizar procesos como la evaluación, el seguimiento académico y la generación de informes.</p>
+                        </div>
+                        
+                        <div class="teoria">
+                            <h5>¿Qué es JavaScript?</h5>
+                            <p>JavaScript es un lenguaje de programación que permite crear aplicaciones interactivas en páginas web. Es ideal para desarrollar herramientas educativas dinámicas y sistemas de gestión académica accesibles desde cualquier navegador.</p>
+                        </div>
+                    </div>
+
+                    <h4>🏗️ Las 3 Estructuras Fundamentales</h4>
+                    
+                    <div class="diagrama">
+                        <h5>Flujo de un Programa</h5>
+                        <div class="diagrama-box">INICIO</div>
+                        <div class="arrow">↓</div>
+                        <div class="diagrama-box">ESTRUCTURA SECUENCIAL<br>(paso a paso)</div>
+                        <div class="arrow">↓</div>
+                        <div class="diagrama-box">ESTRUCTURA CONDICIONAL<br>(decisiones: si/no)</div>
+                        <div class="arrow">↓</div>
+                        <div class="diagrama-box">ESTRUCTURA REPETITIVA<br>(ciclos: mientras/para)</div>
+                        <div class="arrow">↓</div>
+                        <div class="diagrama-box">FIN</div>
+                    </div>
+
+                    <div class="aplicacion-docente">
+                        <h5>🎪 Ejemplo Cotidiano del Docente:</h5>
+                        <p><strong>Proceso de Evaluación de un Grupo:</strong></p>
+                        <ol>
+                            <li><span class="highlight">Secuencial:</span> Recoger las evaluaciones, contar el total</li>
+                            <li><span class="highlight">Condicional:</span> Si la nota ≥ 3.0 entonces "Aprobado", sino "Reprobado"</li>
+                            <li><span class="highlight">Repetitiva:</span> Para cada estudiante, calcular promedio y determinar estado</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- SECCIÓN: SECUENCIALES -->
+            <!-- ============================================ -->
+            <div id="secuenciales" class="section">
+                <div class="card">
+                    <h3>➡️ Estructuras Secuenciales</h3>
+                    <p>Las estructuras secuenciales ejecutan instrucciones una tras otra, en orden lineal. Son la base de cualquier programa y representan el flujo natural de procesamiento de información.</p>
+                    
+                    <div class="teoria">
+                        <h5>🔑 Características:</h5>
+                        <ul>
+                            <li>Ejecución línea por línea</li>
+                            <li>Orden predecible y determinista</li>
+                            <li>Sin saltos ni decisiones</li>
+                            <li>Ideal para cálculos matemáticos y procesamiento directo</li>
+                        </ul>
+                    </div>
+
+                    <div class="diagrama">
+                        <h5>Flujo Secuencial</h5>
+                        <div class="diagrama-box">1. Entrada de Datos</div>
+                        <div class="arrow">↓</div>
+                        <div class="diagrama-box">2. Procesamiento</div>
+                        <div class="arrow">↓</div>
+                        <div class="diagrama-box">3. Salida de Resultados</div>
+                    </div>
+
+                    <div class="aplicacion-docente">
+                        <h5>📌 Aplicaciones en Educación:</h5>
+                        <ul>
+                            <li>Cálculo de promedios de notas</li>
+                            <li>Conversión de escalas de calificación</li>
+                            <li>Suma de puntos en rúbricas</li>
+                            <li>Cálculo de porcentajes de asistencia</li>
+                        </ul>
+                    </div>
+
+                    <div class="ejemplo">
+                        <h4>💻 Ejemplo Práctico: Calculadora de Promedio Estudiantil</h4>
+                        
+                        <div class="input-group">
+                            <label>Nombre del estudiante:</label>
+                            <input type="text" id="nombreEstudiante" placeholder="Ej: María González">
+                        </div>
+                        <div class="input-group">
+                            <label>Nota Parcial 1 (0-5):</label>
+                            <input type="number" id="nota1" min="0" max="5" step="0.1" placeholder="3.5">
+                        </div>
+                        <div class="input-group">
+                            <label>Nota Parcial 2 (0-5):</label>
+                            <input type="number" id="nota2" min="0" max="5" step="0.1" placeholder="4.0">
+                        </div>
+                        <div class="input-group">
+                            <label>Nota Parcial 3 (0-5):</label>
+                            <input type="number" id="nota3" min="0" max="5" step="0.1" placeholder="3.8">
+                        </div>
+                        <button class="btn" onclick="calcularPromedio()">Calcular Promedio</button>
+                        <div id="resultadoPromedio"></div>
+                    </div>
+
+                    <h4>📝 Código JavaScript:</h4>
+                    <div class="code-section">
+                        <pre><code>// ===================================
+// ESTRUCTURA SECUENCIAL
+// ===================================
+
+function calcularPromedio() {
+    // PASO 1: ENTRADA - Obtener datos
+    let nombre = document.getElementById('nombreEstudiante').value;
+    let n1 = parseFloat(document.getElementById('nota1').value);
+    let n2 = parseFloat(document.getElementById('nota2').value);
+    let n3 = parseFloat(document.getElementById('nota3').value);
+    
+    // Validación de datos
+    if (!nombre || isNaN(n1) || isNaN(n2) || isNaN(n3)) {
+        mostrarError('resultadoPromedio', 'Complete todos los campos');
+        return;
+    }
+    
+    // PASO 2: PROCESAMIENTO - Calcular
+    let suma = n1 + n2 + n3;
+    let promedio = suma / 3;
+    
+    // PASO 3: SALIDA - Mostrar resultado
+    mostrarResultado(nombre, promedio);
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- SECCIÓN: CONDICIONALES -->
+            <!-- ============================================ -->
+            <div id="condicionales" class="section">
+                <div class="card">
+                    <h3>🔀 Estructuras Condicionales</h3>
+                    <p>Las estructuras condicionales permiten tomar decisiones basadas en condiciones. Fundamentales para clasificar estudiantes y generar retroalimentación personalizada.</p>
+                    
+                    <div class="teoria">
+                        <h5>🔑 Tipos de Condicionales:</h5>
+                        <ul>
+                            <li><strong>if simple:</strong> Ejecuta código si se cumple condición</li>
+                            <li><strong>if-else:</strong> Dos caminos según condición</li>
+                            <li><strong>if-else if-else:</strong> Múltiples condiciones</li>
+                            <li><strong>switch:</strong> Selección entre opciones específicas</li>
+                        </ul>
+                    </div>
+
+                    <div class="aplicacion-docente">
+                        <h5>📌 Aplicaciones en Educación:</h5>
+                        <ul>
+                            <li>Clasificación por desempeño académico</li>
+                            <li>Retroalimentación personalizada</li>
+                            <li>Alertas de bajo rendimiento</li>
+                            <li>Determinación de promoción</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="ejemplo">
+                        <h4>💻 Ejemplo: Sistema de Evaluación Integral</h4>
+                        
+                        <div class="input-group">
+                            <label>Nombre del estudiante:</label>
+                            <input type="text" id="nombreEval" placeholder="Ej: Carlos Pérez">
+                        </div>
+                        <div class="input-group">
+                            <label>Nota final (0-5):</label>
+                            <input type="number" id="notaFinal" min="0" max="5" step="0.1" placeholder="3.5">
+                        </div>
+                        <div class="input-group">
+                            <label>Asistencia (%):</label>
+                            <input type="number" id="asistencia" min="0" max="100" placeholder="85">
+                        </div>
+                        <button class="btn" onclick="evaluar()">Evaluar Estudiante</button>
+                        <div id="resultadoEval"></div>
+                    </div>
+
+                    <h4>📝 Código JavaScript:</h4>
+                    <div class="code-section">
+                        <pre><code>// ===================================
+// ESTRUCTURA CONDICIONAL MÚLTIPLE
+// ===================================
+
+function evaluar() {
+    let nota = parseFloat(document.getElementById('notaFinal').value);
+    let asistencia = parseFloat(document.getElementById('asistencia').value);
+    
+    let estado, mensaje, color;
+    
+    // Condicionales anidados
+    if (nota >= 4.5 && asistencia >= 90) {
+        estado = "EXCELENTE";
+        mensaje = "¡Felicitaciones!";
+        color = "#2e7d32";
+    } else if (nota >= 3.5 && asistencia >= 80) {
+        estado = "APROBADO";
+        mensaje = "Buen trabajo";
+        color = "#388e3c";
+    } else {
+        estado = "REPROBADO";
+        mensaje = "Plan de mejoramiento";
+        color = "#d32f2f";
+    }
+    
+    mostrarResultadoEval(estado, mensaje, color);
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- SECCIÓN: CICLOS -->
+            <!-- ============================================ -->
+            <div id="ciclos" class="section">
+                <div class="card">
+                    <h3>🔄 Estructuras Repetitivas (Ciclos)</h3>
+                    <p>Los ciclos permiten repetir código múltiples veces. Esenciales para procesar grupos de estudiantes y generar estadísticas.</p>
+                    
+                    <div class="teoria">
+                        <h5>🔑 Tipos de Ciclos:</h5>
+                        <ul>
+                            <li><strong>for:</strong> Número conocido de iteraciones</li>
+                            <li><strong>while:</strong> Mientras se cumpla condición</li>
+                            <li><strong>do-while:</strong> Ejecuta al menos una vez</li>
+                            <li><strong>for...of:</strong> Itera sobre arreglos</li>
+                        </ul>
+                    </div>
+
+                    <div class="aplicacion-docente">
+                        <h5>📌 Aplicaciones en Educación:</h5>
+                        <ul>
+                            <li>Procesar calificaciones grupales</li>
+                            <li>Generar reportes masivos</li>
+                            <li>Calcular estadísticas del curso</li>
+                            <li>Validar asistencia completa</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="ejemplo">
+                        <h4>💻 Ejemplo: Análisis de Grupo</h4>
+                        
+                        <div class="input-group">
+                            <label>Calificaciones (separadas por comas):</label>
+                            <textarea id="listaNotas" placeholder="3.5, 4.0, 3.8, 4.5, 3.2, 4.8, 3.0"></textarea>
+                        </div>
+                        <button class="btn" onclick="procesarNotas()">Procesar Grupo</button>
+                        <div id="resultadoNotas"></div>
+                    </div>
+
+                    <h4>📝 Código JavaScript:</h4>
+                    <div class="code-section">
+                        <pre><code>// ===================================
+// ESTRUCTURA REPETITIVA (FOR)
+// ===================================
+
+function procesarNotas() {
+    let input = document.getElementById('listaNotas').value;
+    let notas = input.split(',').map(n => parseFloat(n.trim()));
+    
+    let suma = 0;
+    let aprobados = 0;
+    let reprobados = 0;
+    
+    // Ciclo FOR para procesar cada nota
+    for (let i = 0; i < notas.length; i++) {
+        suma += notas[i];
+        
+        if (notas[i] >= 3.0) {
+            aprobados++;
+        } else {
+            reprobados++;
+        }
+    }
+    
+    let promedio = suma / notas.length;
+    mostrarEstadisticas(promedio, aprobados, reprobados);
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- SECCIÓN: ARREGLOS -->
+            <!-- ============================================ -->
+            <div id="arreglos" class="section">
+                <div class="card">
+                    <h3>📊 Estructuras de Datos: Arreglos</h3>
+                    <p>Los arreglos almacenan colecciones de datos. Perfectos para gestionar listas de estudiantes y registros académicos.</p>
+                    
+                    <div class="teoria">
+                        <h5>🔑 Operaciones con Arreglos:</h5>
+                        <ul>
+                            <li><strong>push():</strong> Agregar elemento al final</li>
+                            <li><strong>pop():</strong> Eliminar último elemento</li>
+                            <li><strong>sort():</strong> Ordenar elementos</li>
+                            <li><strong>filter():</strong> Filtrar por condición</li>
+                            <li><strong>map():</strong> Transformar elementos</li>
+                        </ul>
+                    </div>
+
+                    <div class="aplicacion-docente">
+                        <h5>📌 Aplicaciones en Educación:</h5>
+                        <ul>
+                            <li>Gestión de listas de estudiantes</li>
+                            <li>Almacenamiento de calificaciones</li>
+                            <li>Registro de asistencias</li>
+                            <li>Base de datos académica</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="ejemplo">
+                        <h4>💻 Ejemplo: Sistema de Gestión</h4>
+                        
+                        <div class="input-group">
+                            <label>Nombre:</label>
+                            <input type="text" id="nombreAgregar" placeholder="Nombre estudiante">
+                        </div>
+                        <div class="input-group">
+                            <label>Grado:</label>
+                            <select id="gradoAgregar">
+                                <option>6°</option>
+                                <option>7°</option>
+                                <option>8°</option>
+                                <option>9°</option>
+                                <option>10°</option>
+                                <option>11°</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Promedio:</label>
+                            <input type="number" id="promedioAgregar" min="0" max="5" step="0.1" placeholder="4.0">
+                        </div>
+                        <button class="btn" onclick="agregarEstudiante()">Agregar</button>
+                        <button class="btn" onclick="mostrarEstudiantes()">Mostrar Lista</button>
+                        <button class="btn" onclick="ordenarPorPromedio()">Ordenar</button>
+                        <div id="resultadoEstudiantes"></div>
+                    </div>
+
+                    <h4>📝 Código JavaScript:</h4>
+                    <div class="code-section">
+                        <pre><code>// ===================================
+// ARREGLO DE OBJETOS
+// ===================================
+
+let estudiantes = [];
+
+function agregarEstudiante() {
+    let estudiante = {
+        nombre: document.getElementById('nombreAgregar').value,
+        grado: document.getElementById('gradoAgregar').value,
+        promedio: parseFloat(document.getElementById('promedioAgregar').value)
+    };
+    
+    // Agregar al arreglo
+    estudiantes.push(estudiante);
+    alert('Estudiante agregado');
+}
+
+function ordenarPorPromedio() {
+    // Ordenar arreglo
+    estudiantes.sort((a, b) => b.promedio - a.promedio);
+    mostrarEstudiantes();
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- SECCIÓN: BÚSQUEDA -->
+            <!-- ============================================ -->
+            <div id="busqueda" class="section">
+                <div class="card">
+                    <h3>🔍 Algoritmos de Búsqueda</h3>
+                    <p>Los algoritmos de búsqueda localizan información específica dentro de conjuntos de datos.</p>
+                    
+                    <div class="teoria">
+                        <h5>🔑 Tipos de Búsqueda:</h5>
+                        <ul>
+                            <li><strong>Lineal:</strong> Revisa elemento por elemento</li>
+                            <li><strong>Binaria:</strong> Divide y busca (requiere orden)</li>
+                            <li><strong>Por filtros:</strong> Múltiples criterios</li>
+                        </ul>
+                    </div>
+
+                    <div class="aplicacion-docente">
+                        <h5>📌 Aplicaciones en Educación:</h5>
+                        <ul>
+                            <li>Localizar estudiante por nombre</li>
+                            <li>Filtrar por grado o curso</li>
+                            <li>Buscar por rango de notas</li>
+                            <li>Consultar historial académico</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="ejemplo">
+                        <h4>💻 Ejemplo: Buscador</h4>
+                        
+                        <div class="input-group">
+                            <label>Criterio:</label>
+                            <select id="criterioBusqueda">
+                                <option value="nombre">Por Nombre</option>
+                                <option value="grado">Por Grado</option>
+                                <option value="promedio">Por Promedio Mínimo</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Valor:</label>
+                            <input type="text" id="valorBusqueda" placeholder="Valor a buscar">
+                        </div>
+                        <button class="btn" onclick="buscarEstudiante()">Buscar</button>
+                        <div id="resultadoBusqueda"></div>
+                    </div>
+
+                    <h4>📝 Código JavaScript:</h4>
+                    <div class="code-section">
+                        <pre><code>// ===================================
+// BÚSQUEDA LINEAL
+// ===================================
+
+function buscarEstudiante() {
+    let criterio = document.getElementById('criterioBusqueda').value;
+    let valor = document.getElementById('valorBusqueda').value;
+    let resultados = [];
+    
+    // Búsqueda lineal en el arreglo
+    for (let i = 0; i < estudiantes.length; i++) {
+        if (criterio === 'nombre') {
+            if (estudiantes[i].nombre.toLowerCase()
+                .includes(valor.toLowerCase())) {
+                resultados.push(estudiantes[i]);
+            }
+        } else if (criterio === 'grado') {
+            if (estudiantes[i].grado === valor) {
+                resultados.push(estudiantes[i]);
+            }
+        }
+    }
+    
+    mostrarResultados(resultados);
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- SECCIÓN: ORDENAMIENTO -->
+            <!-- ============================================ -->
+            <div id="ordenamiento" class="section">
+                <div class="card">
+                    <h3>📈 Algoritmos de Ordenamiento</h3>
+                    <p>Los algoritmos de ordenamiento organizan datos según criterios específicos.</p>
+                    
+                    <div class="teoria">
+                        <h5>🔑 Métodos de Ordenamiento:</h5>
+                        <ul>
+                            <li><strong>Burbuja:</strong> Compara pares adyacentes</li>
+                            <li><strong>Selección:</strong> Selecciona el mínimo</li>
+                            <li><strong>Inserción:</strong> Inserta en posición correcta</li>
+                            <li><strong>Sort nativo:</strong> Método JavaScript optimizado</li>
+                        </ul>
+                    </div>
+
+                    <div class="aplicacion-docente">
+                        <h5>📌 Aplicaciones en Educación:</h5>
+                        <ul>
+                            <li>Ranking de estudiantes</li>
+                            <li>Orden alfabético de listas</li>
+                            <li>Clasificación por desempeño</li>
+                            <li>Organización de reportes</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="ejemplo">
+                        <h4>💻 Ejemplo: Ordenar Estudiantes</h4>
+                        
+                        <div class="input-group">
+                            <label>Criterio de ordenamiento:</label>
+                            <select id="criterioOrden">
+                                <option value="nombre">Alfabético (Nombre)</option>
+                                <option value="promedio">Por Promedio</option>
+                                <option value="grado">Por Grado</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Orden:</label>
+                            <select id="direccionOrden">
+                                <option value="asc">Ascendente</option>
+                                <option value="desc">Descendente</option>
+                            </select>
+                        </div>
+                        <button class="btn" onclick="ordenarEstudiantes()">Ordenar</button>
+                        <div id="resultadoOrden"></div>
+                    </div>
+
+                    <h4>📝 Código JavaScript:</h4>
+                    <div class="code-section">
+                        <pre><code>// ===================================
+// ORDENAMIENTO CON SORT()
+// ===================================
+
+function ordenarEstudiantes() {
+    let criterio = document.getElementById('criterioOrden').value;
+    let direccion = document.getElementById('direccionOrden').value;
+    
+    estudiantes.sort((a, b) => {
+        let comparacion;
+        
+        if (criterio === 'nombre') {
+            comparacion = a.nombre.localeCompare(b.nombre);
+        } else if (criterio === 'promedio') {
+            comparacion = a.promedio - b.promedio;
+        } else {
+            comparacion = a.grado.localeCompare(b.grado);
+        }
+        
+        return direccion === 'desc' ? -comparacion : comparacion;
+    });
+    
+    mostrarEstudiantesOrdenados();
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>© 2025 - Estructuras Algorítmicas en Educación</strong></p>
+            <p>Recurso educativo para docentes y estudiantes de programación</p>
+        </footer>
+    </div>
+
+    <!-- Enlace al archivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
